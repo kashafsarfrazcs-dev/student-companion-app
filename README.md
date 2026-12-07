@@ -77,6 +77,11 @@ Sign in and test:
 
 Click Get Started → Sign In using the pre-filled demo account (student@campus.edu / campus1234).
 
+### Firebase Console
+
+
+<img width="1846" height="572" alt="image" src="https://github.com/user-attachments/assets/a0ef597b-c742-4b47-886f-4d468beef6ed" />
+
 
 ### Team Contributions
 
